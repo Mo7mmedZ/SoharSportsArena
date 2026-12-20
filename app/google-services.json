@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463502521178",
+    "project_id": "soharsportsarena",
+    "storage_bucket": "soharsportsarena.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463502521178:android:188106a3e0a440995d7963",
+        "android_client_info": {
+          "package_name": "com.example.sohararena"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1-Y7hjhIWqp_qpwyobCYTDa0IbPcjolY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

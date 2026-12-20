@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="sa_green">#1B7F4B</color>
+    <color name="sa_dark">#0F5132</color>
+    <color name="sa_light">#E8F5E9</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
